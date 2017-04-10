@@ -13,6 +13,7 @@ Not all documentation follows a paper-based format either – you may find help,
 Some technical communicators specialise in one method or level of communication, such as developing simulations for novice users of a system or text-based information to support experts. Others have a broader remit, covering a range of communication needs.
 
 # Why is this important?
+(Missing text to go here)
 
 # Contributors to this article
 
