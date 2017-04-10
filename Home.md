@@ -1,4 +1,4 @@
-This a site for developing introductory articles on technical communication. These articles will be posted to the ISTC website when they have been finalised. 
+This a site for developing introductory articles on technical communication. These articles will be posted to the [ISTC Website](www.istc.org.uk) when they have been finalised. 
 
 # Guide to contributors
 The purpose of these articles is to increase the awareness of the technical communicator profession, and the value it can provide. We're asking ISTC Business Affiliates and Members to participate as contributors. Each participant takes one topic and provides a definition and a short essay on why that term is important.
