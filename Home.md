@@ -20,16 +20,16 @@ We suggest the following structure:
 ### Possible topics
 
 * Why do we need technical communication?
-* Do I need to provide a user guide for legal reasons?
+* [Do I need to provide a user guide for legal reasons?](https://github.com/ISTCtechcomm/General/wiki/Do-I-need-to-provide-a-user-guide-for-legal-reasons%3F)
 * What is involved in translating content?
 * What is a technical communicator?
 * What do technical communicators do?
-* How is a user manual created?
+* [How is a user guide created?](https://github.com/ISTCtechcomm/General/wiki/How-is-a-user-guide-created%3F)
 * What skills do you need to be a technical communicator?
 * Do products need user guides these days?
 * Thinking of a career in Technical Communications? (this already exists)
 * What is the difference between technical communication and UX, UI, copywriting etc?
 * What is scientific and technical communication?
 * How is technical communication changing?
-* Are there any standards for user guides?
+* [Are there any standards for technical documentation?](https://github.com/ISTCtechcomm/General/wiki/Are-there-any-standards-for-technical-documentation%3F)
 * What training do you need to become a technical communicator?
