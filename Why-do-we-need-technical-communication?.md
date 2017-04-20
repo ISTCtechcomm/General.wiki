@@ -16,9 +16,9 @@ Technical communication tends to answer the six important questions: what, when,
 
 # Why is this important?
 
-Communication is an essential ingredient for the success and quality of any product, service or business. If people cannot use something, or cannot find out how to solve problems they might come across, they are less likely to use or buy your product or service.
+Communication is an essential ingredient for the success and quality of any product, service or business. If people cannot use something, or cannot find out how to solve problems they might come across, they are less likely to use or buy your product or service. 
 
-In certain industries technical documents are a legal requirement. There are many standards which define the technical information that must be included. Medical device manufacturers, for example, must follow the Medical Device Directive (2007) which states that "each device should be accompanied by the information needed to use it safely…"
+In certain industries technical documents are a legal requirement. Many countries have their own regulations which define the technical information that must be included in user documentation. For example, medical device manufacturers must conform to the Medical Device Directive (2007) which states that "each device should be accompanied by the information needed to use it safely…"
 
 From the perspective of an organisation thinking of investing in a new product or service, a consideration is how much time their staff are going to have to spend trying to work out how to do something. Time spent on the phone to a help desk, or asking colleagues for help, is not productive time. Although there is a learning curve with anything new, good supporting documentation makes learning new ways of doing things as quick and easy as possible.
 
